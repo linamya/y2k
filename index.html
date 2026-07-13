@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мобильный сайт</title>
+    <style>
+        /* Сброс базовых отступов */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #000; /* Цвет фона страницы */
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Контейнер для каждого фото */
+        .photo-block {
+            width: 100%;
+        }
+
+        /* Настройки изображений: во всю ширину, высота по пропорциям */
+        .photo-block img {
+            width: 100%;       /* Растягивается на всю ширину экрана */
+            height: auto;      /* Высота подстраивается автоматически */
+            display: block;    /* Убирает зазоры под картинками */
+        }
+
+        /* Ссылка-обертка для кликабельного фото */
+        .photo-link {
+            display: block;
+            width: 100%;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1 - ФОТО -->
+    <div class="photo-block">
+        <img src="1.png" alt="Фото 1">
+    </div>
+
+    <!-- 2 - ФОТО И ССЫЛКА НА КАРТУ -->
+    <div class="photo-block">
+        <!-- Вставьте свою ссылку на Яндекс.Карты, Google Maps или 2ГИС вместо href -->
+        <a href="https://yandex.ru/maps/org/velyur/81599438825/" target="_blank" class="photo-link">
+            <img src="2.png" alt="Локация на карте">
+        </a>
+    </div>
+
+    <!-- 3 - ФОТО -->
+    <div class="photo-block">
+        <img src="3.png" alt="Фото 3">
+    </div>
+
+    <!-- 4 - ФОТО -->
+    <div class="photo-block">
+        <img src="4.png"Фото 4">
+    </div>
+
+</body>
+</html>
